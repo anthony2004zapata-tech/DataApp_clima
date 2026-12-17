@@ -1,0 +1,34 @@
+{
+  "filas_crudas": 33909,
+  "duplicados_o_fechas_invalidas": 0,
+  "tmax_fuera_de_rango": 0,
+  "tmin_fuera_de_rango": 0,
+  "precip_fuera_de_rango": 0,
+  "tmin_mayor_que_tmax": 0,
+  "fechas_faltantes_por_ciudad": {
+    "Chiclayo": 0,
+    "Piura": 0,
+    "Tumbes": 0
+  },
+  "nulos_antes": {
+    "tmax": 3,
+    "tmin": 3,
+    "precip": 3
+  },
+  "nulos_despues": {
+    "tmax": 0,
+    "tmin": 0,
+    "precip": 3
+  },
+  "porcentaje_nulos_final": 0.003,
+  "filas_finales": 33909,
+  "periodo": [
+    "1996-01-01",
+    "2026-12-11"
+  ],
+  "ciudades": [
+    "Chiclayo",
+    "Piura",
+    "Tumbes"
+  ]
+}
